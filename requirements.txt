@@ -1,0 +1,8 @@
+ultralytics==8.0.157
+opencv-python
+flask
+flask-socketio
+eventlet
+easyocr
+numpy
+torch
